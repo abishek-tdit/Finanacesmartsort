@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Super Finance Automation Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="Base.ExtentTestListener"/>
+    </listeners>
+
+    <test name="Super Finance Complete Flow">
+
+        <classes>
+            <class name="Testcase.AALoginTest"/>
+            <class name="Testcase.ADashboardTest"/>
+            <class name="Testcase.BAccountsPayablesTest"/>
+            <class name="Testcase.CAccountsReceivablesTest"/>
+            <class name="Testcase.DOrdersSummaryTest"/>
+            <class name="Testcase.EDeliveryOrdersTest"/>
+            <class name="Testcase.FDirectDeliveryOrdersTest"/>
+            <class name="Testcase.GCollectorReportsTest"/>
+            <class name="Testcase.HRewardHistoryTest"/>
+            <class name="Testcase.IRedeemTest"/>
+            <class name="Testcase.JSalesSummaryTest"/>
+            <class name="Testcase.KMasterInformationTest"/>
+        </classes>
+    </test>
+</suite>
